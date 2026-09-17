@@ -5,7 +5,7 @@ Developer,influencer
 --------------------
 
 * 🌍  I'm based in Chiang Mai
-* ✉️  You can contact me at [yanisathippanya@gmail.com](mailto:yanisathippanya@gmail.com)
+* ✉️  You can contact me at [yanisathippanya@gmail.com](@gmail.com](https://www.instagram.com/sk4hxd?stkn=MWprdW1ha2Q2ZzEzMg%3D%3D&utm_source=qr))
 * 🧠  I'm learning C,C++,java,python
 
 <a href="https://www.github.com/Cream-68CPE" target="_blank" rel="noreferrer"><img
