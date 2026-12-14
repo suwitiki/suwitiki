@@ -6,6 +6,15 @@ I'm Suwiti Keanbuddee
 I enjoy solving problems through code and turning ideas into useful software.
 I value clean code, thoughtful design, and continuous learning.
 
+## Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | JavaScript, TypeScript, Python, C/C++ |
+| Frontend | React, HTML, CSS |
+| Backend | Node.js, Express |
+| Databases | PostgreSQL, MySQL |
+| Tools | Git, GitHub, Docker, Linux |
 ### My Approach
 
 - Understand the problem before writing code.
