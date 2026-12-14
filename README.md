@@ -1,6 +1,9 @@
 # Hello everyone 
 I'm Suwiti Keanbuddee
 
+**Email:** [YOUR_EMAIL](mailto:saboza13443@gmail.com)  
+**Portfolio:** [View my portfolio](https://suwiti-ke.web.app/)
+
 **Software Engineer & Developer**
 
 I enjoy solving problems through code and turning ideas into useful software.
@@ -26,5 +29,4 @@ I value clean code, thoughtful design, and continuous learning.
 
 Open to connecting, sharing ideas, and building something meaningful.
 
-**Email:** [YOUR_EMAIL](mailto:YOUR_EMAIL)  
-**Portfolio:** [View my portfolio](https://YOUR_PORTFOLIO_URL)
+
