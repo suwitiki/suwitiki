@@ -25,3 +25,7 @@ I value clean code, thoughtful design, and continuous learning.
 ---
 
 Open to connecting, sharing ideas, and building something meaningful.
+
+## Connect
+
+[Email](mailto:saboza13443@gmail.com) · [Portfolio](https://suwiti-ke.web.app/)
