@@ -1,8 +1,8 @@
 # Hello everyone 
 I'm Suwiti Keanbuddee
 
-**Email:** [YOUR_EMAIL](mailto:saboza13443@gmail.com)  
-**Portfolio:** [View my portfolio](https://suwiti-ke.web.app/)
+**Email:** Saboza13443@gmail.com  
+**Portfolio:** https://suwiti-ke.web.app/
 
 **Software Engineer & Developer**
 
