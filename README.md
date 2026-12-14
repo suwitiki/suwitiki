@@ -1,35 +1,18 @@
-# Hi, I'm Suwiti 👋
+# Hello everyone 
+I'm Suwiti Keanbuddee
 
-### Software Engineer & Developer
+**Software Engineer & Developer**
 
-Computer Engineering student focused on full-stack web development.
-I enjoy turning ideas into practical applications and building software
-that is clear, reliable, and easy to use.
+I enjoy solving problems through code and turning ideas into useful software.
+I value clean code, thoughtful design, and continuous learning.
 
-- Building web applications with React, Node.js, and TypeScript
-- Interested in backend development, databases, and software architecture
-- Continuously improving through hands-on projects and collaboration
+### My Approach
 
-## Tech Stack
+- Understand the problem before writing code.
+- Keep solutions simple, readable, and maintainable.
+- Stay open to feedback and new perspectives.
+- Learn, build, and improve along the way.
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | JavaScript, TypeScript, Python, C/C++ |
-| Frontend | React, HTML, CSS |
-| Backend | Node.js, Express |
-| Databases | PostgreSQL, MySQL |
-| Tools | Git, GitHub, Docker, Linux |
+---
 
-## Selected Projects
-
-### School Management System
-A web application designed to simplify school administration
-and provide students and teachers with convenient access to information.
-
-### AI Smart Planting Monitor
-A monitoring system that collects environmental data and presents
-insights through a web dashboard.
-
-## Connect
-
-[Email](mailto:YOUR_EMAIL) · [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN/) · [Portfolio](https://YOUR_WEBSITE)
+Open to connecting, sharing ideas, and building something meaningful.
